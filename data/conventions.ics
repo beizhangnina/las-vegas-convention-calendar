@@ -78,6 +78,83 @@ DESCRIPTION:Verify current dates on the official site. https://mjbizcon.co
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ldi-2026-2026-12-02@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261209
+SUMMARY:LDI (Live Design International) 2026
+LOCATION:Las Vegas Convention Center\, West Hall
+URL:https://www.ldishow.com/
+DESCRIPTION:Verify current dates on the official site. https://www.ldishow
+ .com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-identity-access-management-summit-2026-2026-12-07@vegasteamret
+ reat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261210
+SUMMARY:Gartner Identity & Access Management Summit 2026
+LOCATION:Caesars Forum
+URL:https://www.gartner.com/en/conferences/na/identity-access-management-u
+ s
+DESCRIPTION:Verify current dates on the official site. https://www.gartner
+ .com/en/conferences/na/identity-access-management-us
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:irrigation-show-2026-2026-12-07@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261211
+SUMMARY:Irrigation Show and Education Week 2026
+LOCATION:Las Vegas
+URL:https://www.irrigation.org/
+DESCRIPTION:Verify current dates on the official site. https://www.irrigat
+ ion.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:gartner-it-infrastructure-operations-cloud-2026-2026-12-08@vegasteamre
+ treat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261211
+SUMMARY:Gartner IT Infrastructure\, Operations & Cloud Strategies Conferen
+ ce 2026
+LOCATION:The Venetian
+URL:https://www.gartner.com/en/conferences/na/infrastructure-operations-cl
+ oud-us
+DESCRIPTION:Verify current dates on the official site. https://www.gartner
+ .com/en/conferences/na/infrastructure-operations-cloud-us
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:groundwater-week-2026-2026-12-08@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261211
+SUMMARY:Groundwater Week 2026
+LOCATION:Las Vegas Convention Center
+URL:https://groundwaterweek.com/
+DESCRIPTION:Verify current dates on the official site. https://groundwater
+ week.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a4m-longevity-fest-2026-2026-12-11@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:A4M Longevity Fest 2026
+LOCATION:Las Vegas
+URL:https://www.a4m.com/
+DESCRIPTION:Verify current dates on the official site. https://www.a4m.com
+ /
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:ces-2027-01-06@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270106
@@ -99,6 +176,18 @@ LOCATION:Mandalay Bay Convention Center
 URL:https://expo.ppai.org/
 DESCRIPTION:Verify current dates on the official site. https://expo.ppai.o
  rg/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:nadl-vision-21-2027-2027-01-14@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270117
+SUMMARY:NADL Vision 21 2027
+LOCATION:Caesars Palace
+URL:https://www.nadl.org/vision-21
+DESCRIPTION:Verify current dates on the official site. https://www.nadl.or
+ g/vision-21
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -198,6 +287,17 @@ DESCRIPTION:Verify current dates on the official site. https://www.builder
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:manifest-vegas-2027-2027-02-08@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270211
+SUMMARY:Manifest: The Future of Logistics 2027
+LOCATION:The Venetian
+URL:https://manife.st/
+DESCRIPTION:Verify current dates on the official site. https://manife.st/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:wwin-show-2027-02-15@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270215
@@ -246,6 +346,42 @@ DESCRIPTION:Verify current dates on the official site. https://offpricesho
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:fintech-meetup-2027-2027-02-22@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:Fintech Meetup 2027
+LOCATION:The Venetian
+URL:https://www.fintechmeetup.com/
+DESCRIPTION:Verify current dates on the official site. https://www.fintech
+ meetup.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ifa-annual-convention-2027-2027-02-22@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:IFA Annual Convention 2027
+LOCATION:Mandalay Bay Convention Center
+URL:https://www.franchise.org/annual-convention/
+DESCRIPTION:Verify current dates on the official site. https://www.franchi
+ se.org/annual-convention/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:parker-seminars-las-vegas-2027-2027-02-25@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:Parker Seminars Las Vegas 2027
+LOCATION:Caesars Forum
+URL:https://www.parkerseminars.com/
+DESCRIPTION:Verify current dates on the official site. https://www.parkers
+ eminars.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:wvc-annual-conference-2027-02-28@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270228
@@ -270,6 +406,30 @@ DESCRIPTION:Verify current dates on the official site. https://www.wppiexp
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:icba-live-2027-2027-03-01@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:ICBA LIVE 2027
+LOCATION:Fontainebleau Las Vegas
+URL:https://www.icba.org/live
+DESCRIPTION:Verify current dates on the official site. https://www.icba.or
+ g/live
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-charging-summit-expo-2027-2027-03-01@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270304
+SUMMARY:EV Charging Summit & Expo 2027
+LOCATION:Caesars Forum
+URL:https://www.terrapinn.com/exhibition/evchargingsummit/index.stm
+DESCRIPTION:Verify current dates on the official site. https://www.terrapi
+ nn.com/exhibition/evchargingsummit/index.stm
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:asd-market-week-2027-03-02@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270302
@@ -279,6 +439,54 @@ LOCATION:Las Vegas Convention Center (North & Central Halls)
 URL:https://asdonline.com/
 DESCRIPTION:Verify current dates on the official site. https://asdonline.c
  om/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aaos-annual-meeting-2027-2027-03-03@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270307
+SUMMARY:AAOS Annual Meeting 2027
+LOCATION:Venetian Convention & Expo Center
+URL:https://www.aaos.org/annual
+DESCRIPTION:Verify current dates on the official site. https://www.aaos.or
+ g/annual
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ispa-conference-expo-2027-2027-03-03@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:ISPA Conference & Expo 2027
+LOCATION:Mandalay Bay
+URL:https://experienceispa.com/
+DESCRIPTION:Verify current dates on the official site. https://experiencei
+ spa.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:iwce-2027-2027-03-08@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270312
+SUMMARY:IWCE (International Wireless Communications Expo) 2027
+LOCATION:Las Vegas Convention Center\, North Hall
+URL:https://www.iwceexpo.com/
+DESCRIPTION:Verify current dates on the official site. https://www.iwceexp
+ o.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:humanx-2027-2027-03-08@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270311
+SUMMARY:HumanX 2027
+LOCATION:Mandalay Bay
+URL:https://www.humanx.co/
+DESCRIPTION:Verify current dates on the official site. https://www.humanx.
+ co/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -320,6 +528,54 @@ DESCRIPTION:Verify current dates on the official site. https://www.lightfa
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:channel-partners-conference-expo-2027-2027-03-15@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:Channel Partners Conference & Expo 2027
+LOCATION:The Venetian
+URL:https://www.channelpartnersconference.com/
+DESCRIPTION:Verify current dates on the official site. https://www.channel
+ partnersconference.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:amusement-expo-international-2027-2027-03-15@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:Amusement Expo International 2027
+LOCATION:Las Vegas Convention Center
+URL:https://www.amusementexpo.org/
+DESCRIPTION:Verify current dates on the official site. https://www.amuseme
+ ntexpo.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:murtec-2027-2027-03-15@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:MURTEC 2027
+LOCATION:Caesars Palace
+URL:https://www.murtec.com/
+DESCRIPTION:Verify current dates on the official site. https://www.murtec.
+ com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ice-experience-2027-2027-03-15@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270318
+SUMMARY:ICE Experience 2027
+LOCATION:Wynn Las Vegas
+URL:https://mortgagetech.ice.com/experience
+DESCRIPTION:Verify current dates on the official site. https://mortgagetec
+ h.ice.com/experience
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:bar-restaurant-expo-2027-03-22@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270322
@@ -344,6 +600,18 @@ DESCRIPTION:Verify current dates on the official site. https://spring.shop
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:nutanix-next-2027-2027-03-29@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270402
+SUMMARY:Nutanix .NEXT 2027
+LOCATION:Las Vegas
+URL:https://www.nutanix.com/next
+DESCRIPTION:Verify current dates on the official site. https://www.nutanix
+ .com/next
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:isa-sign-expo-2027-03-30@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270330
@@ -353,6 +621,18 @@ LOCATION:Mandalay Bay Convention Center
 URL:https://www.signexpo.org/
 DESCRIPTION:Verify current dates on the official site. https://www.signexp
  o.org/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:iss-world-expo-2027-2027-03-30@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:Inside Self Storage World Expo 2027
+LOCATION:Caesars Forum Conference Center
+URL:https://www.issworldexpo.com/
+DESCRIPTION:Verify current dates on the official site. https://www.issworl
+ dexpo.com/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -404,6 +684,78 @@ DESCRIPTION:Verify current dates on the official site. https://www.pizzaex
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:google-cloud-next-2027-2027-04-13@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:Google Cloud Next 2027
+LOCATION:Mandalay Bay Convention Center
+URL:https://cloud.withgoogle.com/next
+DESCRIPTION:Verify current dates on the official site. https://cloud.withg
+ oogle.com/next
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:medical-spa-show-2027-2027-04-15@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270419
+SUMMARY:The Medical Spa Show 2027
+LOCATION:Wynn Las Vegas
+URL:https://www.medicalspashow.com/
+DESCRIPTION:Verify current dates on the official site. https://www.medical
+ spashow.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:indian-gaming-tradeshow-2027-2027-04-19@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270423
+SUMMARY:Indian Gaming Tradeshow & Convention 2027
+LOCATION:Las Vegas Convention Center
+URL:https://www.indiangamingtradeshow.com/
+DESCRIPTION:Verify current dates on the official site. https://www.indiang
+ amingtradeshow.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:transact-2027-2027-04-19@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270422
+SUMMARY:TRANSACT 2027
+LOCATION:Mandalay Bay
+URL:https://transactshow.com/
+DESCRIPTION:Verify current dates on the official site. https://transactsho
+ w.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:multi-unit-franchising-conference-2027-2027-04-27@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270501
+SUMMARY:Multi-Unit Franchising Conference 2027
+LOCATION:Caesars Forum
+URL:https://www.multiunitfranchisingconference.com/
+DESCRIPTION:Verify current dates on the official site. https://www.multiun
+ itfranchisingconference.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:car-wash-show-2027-2027-05-02@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270506
+SUMMARY:The Car Wash Show 2027
+LOCATION:Las Vegas Convention Center\, North Hall
+URL:https://thecarwashshow.com/
+DESCRIPTION:Verify current dates on the official site. https://thecarwashs
+ how.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:waste-expo-2027-05-03@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270503
@@ -437,6 +789,54 @@ LOCATION:Las Vegas
 URL:https://www.servicenow.com/events/knowledge.html
 DESCRIPTION:Verify current dates on the official site. https://www.service
  now.com/events/knowledge.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:mau-vegas-2027-2027-05-04@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:MAU Vegas 2027
+LOCATION:Bellagio Las Vegas
+URL:https://www.mauvegas.com/
+DESCRIPTION:Verify current dates on the official site. https://www.mauvega
+ s.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:automate-2027-2027-05-10@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:Automate 2027
+LOCATION:Las Vegas Convention Center
+URL:https://www.automateshow.com/
+DESCRIPTION:Verify current dates on the official site. https://www.automat
+ eshow.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:vmware-explore-2027-2027-05-10@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270514
+SUMMARY:VMware Explore 2027
+LOCATION:Resorts World Las Vegas
+URL:https://www.vmware.com/explore
+DESCRIPTION:Verify current dates on the official site. https://www.vmware.
+ com/explore
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:act-expo-2027-2027-05-17@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270521
+SUMMARY:ACT Expo 2027
+LOCATION:Las Vegas Convention Center
+URL:https://www.actexpo.com/
+DESCRIPTION:Verify current dates on the official site. https://www.actexpo
+ .com/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -476,6 +876,18 @@ DESCRIPTION:Verify current dates on the official site. https://thecoutures
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ems-world-live-2027-2027-06-02@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:EMS World Live 2027
+LOCATION:Caesars Forum
+URL:https://www.hmpglobalevents.com/emsworldlive
+DESCRIPTION:Verify current dates on the official site. https://www.hmpglob
+ alevents.com/emsworldlive
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:agta-gemfair-las-vegas-2027-06-03@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270603
@@ -512,6 +924,54 @@ DESCRIPTION:Verify current dates on the official site. https://www.ciscoli
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:aicpa-engage-2027-2027-06-07@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270611
+SUMMARY:AICPA & CIMA ENGAGE 2027
+LOCATION:ARIA Resort & Casino
+URL:https://aicpaengage.com/
+DESCRIPTION:Verify current dates on the official site. https://aicpaengage
+ .com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ahip-2027-2027-06-10@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270612
+SUMMARY:AHIP 2027 2027
+LOCATION:Las Vegas
+URL:https://www.ahip.org/future-conferences
+DESCRIPTION:Verify current dates on the official site. https://www.ahip.or
+ g/future-conferences
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:be-well-beauty-wellness-show-2027-2027-06-12@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270615
+SUMMARY:Be+Well | Beauty and Wellness Show (IBS + IECSC Las Vegas) 2027
+LOCATION:Las Vegas Convention Center
+URL:https://www.bewellshowlasvegas.com/
+DESCRIPTION:Verify current dates on the official site. https://www.bewells
+ howlasvegas.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:zscaler-zenith-live-americas-2027-2027-06-14@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+SUMMARY:Zscaler Zenith Live (Americas) 2027
+LOCATION:ARIA Las Vegas Resort
+URL:https://www.zscaler.com/events/zenith-live
+DESCRIPTION:Verify current dates on the official site. https://www.zscaler
+ .com/events/zenith-live
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:hpe-discover-2027-06-21@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270621
@@ -533,6 +993,18 @@ LOCATION:Westgate Las Vegas Resort & Casino
 URL:https://bowlexpo.com/
 DESCRIPTION:Verify current dates on the official site. https://bowlexpo.co
  m/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:identiverse-2027-2027-06-28@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270702
+SUMMARY:Identiverse 2027
+LOCATION:Mandalay Bay
+URL:https://identiverse.com/
+DESCRIPTION:Verify current dates on the official site. https://identiverse
+ .com/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -560,6 +1032,18 @@ DESCRIPTION:Verify current dates on the official site. https://www.awfsfai
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:clean-show-2027-2027-07-15@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270719
+SUMMARY:The Clean Show 2027
+LOCATION:Las Vegas
+URL:https://the-clean-show.us.messefrankfurt.com/us/en.html
+DESCRIPTION:Verify current dates on the official site. https://the-clean-s
+ how.us.messefrankfurt.com/us/en.html
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:black-hat-usa-2027-07-31@vegasteamretreat.com
 DTSTAMP:20261113T000000Z
 DTSTART;VALUE=DATE:20270731
@@ -569,6 +1053,18 @@ LOCATION:Mandalay Bay Convention Center
 URL:https://www.blackhat.com/
 DESCRIPTION:Verify current dates on the official site. https://www.blackha
  t.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ai4-2027-2027-08-02@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270806
+SUMMARY:Ai4 2027
+LOCATION:The Venetian
+URL:https://ai4.com/vegas/
+DESCRIPTION:Verify current dates on the official site. https://ai4.com/veg
+ as/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -604,6 +1100,30 @@ LOCATION:Caesars Forum
 URL:https://www.expouav.com/
 DESCRIPTION:Verify current dates on the official site. https://www.expouav
  .com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:cedia-expo-2027-2027-09-07@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270911
+SUMMARY:CEDIA Expo 2027
+LOCATION:Las Vegas
+URL:https://cediaexpo.com/
+DESCRIPTION:Verify current dates on the official site. https://cediaexpo.c
+ om/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:travcon-2027-2027-09-12@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270916
+SUMMARY:TravCon 2027
+LOCATION:Paris Las Vegas
+URL:https://www.travcon.org/
+DESCRIPTION:Verify current dates on the official site. https://www.travcon
+ .org/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -762,6 +1282,42 @@ LOCATION:The Venetian Expo and Caesars Forum (2026 venues\; 2027 venue to
 URL:https://www.aapexshow.com/
 DESCRIPTION:Verify current dates on the official site. https://www.aapexsh
  ow.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aao-annual-meeting-2027-2027-11-12@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271116
+SUMMARY:AAO 2027 (American Academy of Ophthalmology) 2027
+LOCATION:Venetian Expo & Hotel
+URL:https://www.aao.org/annual-meeting
+DESCRIPTION:Verify current dates on the official site. https://www.aao.org
+ /annual-meeting
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:supplyside-global-2027-2027-11-15@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271120
+SUMMARY:SupplySide Global 2027
+LOCATION:Mandalay Bay
+URL:https://www.supplysideglobal.com/
+DESCRIPTION:Verify current dates on the official site. https://www.supplys
+ ideglobal.com/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ashp-midyear-2027-2027-12-05@vegasteamretreat.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271209
+SUMMARY:ASHP Midyear Clinical Meeting and Exhibition 2027
+LOCATION:Las Vegas
+URL:https://www.ashp.org/midyear
+DESCRIPTION:Verify current dates on the official site. https://www.ashp.or
+ g/midyear
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
