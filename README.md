@@ -1,5 +1,7 @@
 # Las Vegas Convention Calendar (open data)
 
+[![DOI](https://zenodo.org/badge/github/1457524232.svg)](https://doi.org/10.5281/zenodo.25074445)
+
 Official dates, venues and source links for **114 Las Vegas trade shows and conventions** (CES, SEMA Show, NAB Show, AWS re:Invent, Black Hat USA, DEF CON, JCK, MAGIC, World of Concrete, CONEXPO-CON/AGG and more). Every entry was checked against the show's official website; unverifiable dates are left out.
 
 - **Interactive calendar** (search, filter by month/industry, add to calendar): https://vegasteamretreat.com/tools/convention-calendar
@@ -141,6 +143,14 @@ Last verified: 2026-11-13. The live URLs above are the source of truth; this rep
 ## License and citation
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit **Vegas Team Retreat** with a link to https://vegasteamretreat.com/tools/convention-calendar.
+
+## Citation
+
+Archived on Zenodo: [DOI 10.5281/zenodo.25074445](https://doi.org/10.5281/zenodo.25074445) (release v1.0.0).
+
+```
+Vegas Team Retreat (2026). Las Vegas Convention Calendar 2026–2027 Open Dataset (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25074445
+```
 
 ```
 Vegas Team Retreat. Las Vegas Convention Calendar (open data). https://vegasteamretreat.com/tools/convention-calendar
