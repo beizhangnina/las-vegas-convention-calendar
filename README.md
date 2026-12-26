@@ -17,6 +17,24 @@ Last verified: 2026-11-13. The live URLs above are the source of truth; this rep
 | --- | --- |
 | [`data/conventions.json`](data/conventions.json) | JSON: slug, name, edition, industry, flagship, startDate, endDate (inclusive), venue, officialUrl, sourceUrl, audience, sourceNote |
 | [`data/conventions.ics`](data/conventions.ics) | iCalendar, all-day events (DTEND exclusive) |
+| [`data/las-vegas-conventions-2027.csv`](data/las-vegas-conventions-2027.csv) | v2.0.0: RFC 4180 CSV, 106 shows in 2027 (slug, name, edition, industry, flagship, start_date, end_date, venue, official_url, vtr_guide_url) |
+| [`data/las-vegas-conventions-2027.json`](data/las-vegas-conventions-2027.json) | v2.0.0: JSON, the same 106 shows in 2027 with metadata, official URLs and guide links |
+
+## 2027 edition (v2.0.0)
+
+Release v2.0.0 adds a 2027-only edition: **106 Las Vegas trade shows and conventions in 2027**, each taken from the organizer's official website. The v1.0.0 files above (`data/conventions.json` and `data/conventions.ics`, 114 shows across 2026–2027) are unchanged, so anything already using them keeps working.
+
+- Interactive calendar: https://vegasteamretreat.com/tools/convention-calendar
+- Live JSON feed: https://vegasteamretreat.com/data/conventions.json
+- Live ICS feed: https://vegasteamretreat.com/data/conventions.ics
+
+Shows per month in 2027: January 11, February 13, March 20, April 11, May 11, June 13, July 4, August 3, September 10, October 5, November 4, December 1.
+
+Team housing guides for the Q1 2027 flagship shows:
+
+- CES 2027 (Jan 6–9, 2027): [CES 2027 map](https://vegasteamretreat.com/conventions/ces-2027-map) and [CES 2027 guide](https://vegasteamretreat.com/conventions/ces-2027-guide)
+- World of Concrete 2027 (Jan 18–21, 2027): [World of Concrete 2027 hotels](https://vegasteamretreat.com/conventions/world-of-concrete-2027-hotels)
+- SHOT Show 2027 (Jan 19–22, 2027): [SHOT Show 2027 hotels](https://vegasteamretreat.com/conventions/shot-show-2027-hotels)
 
 ## Upcoming shows
 
